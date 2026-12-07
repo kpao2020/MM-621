@@ -3,7 +3,7 @@
 
 # Log file
 *.log
-!projects/p3/p3.log
+projects/p3/p3.log
 
 # BlueJ files
 *.ctxt
@@ -41,8 +41,5 @@ projects/p3/open-prices-hayward-*.json*
 __pycache__/
 
 # Final paper files
-projects/p3/final_paper*.*
+projects/p3/final_paper_*.txt
 projects/p3/figures/
-
-# Log file
-projects/p3/p3.log
